@@ -35,3 +35,4 @@ if st.button("Submit", key="btn2"):
 st.table(st.session_state.student_list)
 
 st.divider() 
+vinay
